@@ -1,4 +1,4 @@
-<img width="392" height="320" alt="image" src="https://github.com/user-attachments/assets/b41c4c75-8d8f-4e32-b903-dc5924db0bf0" /># Lambda Function in Python: Addition of Two Numbers
+ Lambda Function in Python: Addition of Two Numbers
 
 ## 🎯 Aim
 To write a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum.
